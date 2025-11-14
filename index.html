@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel da Loja</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#f4f4f4; }/* Lateral */
+.sidebar {
+  width: 240px; background:#fff; height:100vh; padding:20px;
+  box-shadow: 2px 0 6px rgba(0,0,0,0.08);
+  position: fixed; top:0; left:0; display:flex; flex-direction:column; gap:18px;
+}
+.sidebar a {
+  text-decoration:none; color:#333; padding:6px 0;
+  font-size:15px;
+}
+.sidebar h3 {
+  margin:10px 0 0 0; font-size:13px; color:#777;
+}
+
+/* Top Bar */
+.topbar {
+  width:100%; height:60px; background:#fff; box-shadow:0 2px 6px rgba(0,0,0,0.06);
+  display:flex; align-items:center; justify-content:space-between; padding:0 20px;
+  position:fixed; top:0; left:240px; z-index:10;
+}
+
+/* Conteúdo */
+.content {
+  margin-left:260px; padding:20px; margin-top:80px;
+}
+
+/* Cards Dashboard */
+.cards { display:grid; grid-template-columns:repeat(auto-fill, minmax(230px,1fr)); gap:20px; }
+.card {
+  background:#fff; padding:20px; border-radius:10px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.06);
+}
+
+/* Tabelas */
+table {
+  width:100%; border-collapse:collapse; background:#fff;
+  box-shadow:0 2px 6px rgba(0,0,0,0.06);
+}
+table th, table td {
+  padding:12px; border-bottom:1px solid #eee; text-align:left;
+}
+
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <a href="#dashboard">Dashboard</a><a href="#catalogo">Catálogo ▼</a>
+<div style="margin-left:15px; display:flex; flex-direction:column; gap:6px;">
+  <a href="#categorias">• Categorias</a>
+  <a href="#produtos">• Produtos</a>
+  <a href="#layout">• Layout</a>
+  <a href="#cupons">• Cupons</a>
+</div>
+
+<a href="#equipe">Equipe</a>
+<a href="#afiliados">Afiliados</a>
+<a href="#antifraude">Anti Fraude</a>
+
+<h3>FINANCEIRO</h3>
+<a href="#carteira">Carteira</a>
+<a href="#disputas">Disputas | Mediações</a>
+<a href="#clientes">Clientes</a>
+<a href="#vendas">Vendas</a>
+
+<h3>CONFIGURAÇÕES</h3>
+<a href="#integracoes">Integrações</a>
+<a href="#pagamentos">Pagamentos</a>
+<a href="#personalizacao">Personalização</a>
+<a href="#configuracoes">Configurações</a>
+
+  </div>  <!-- Topbar -->  <div class="topbar">
+    <div style="font-weight:bold; font-size:20px;">Painel da Loja</div>
+    <div style="display:flex; align-items:center; gap:20px;">
+      <input type="text" placeholder="Buscar..." style="padding:8px 12px; border-radius:6px; border:1px solid #ddd;" />
+      <div style="width:32px; height:32px; background:#ddd; border-radius:50%;"></div>
+    </div>
+  </div>  <!-- Conteúdo -->  <div class="content"><!-- DASHBOARD -->
+<section id="dashboard">
+  <h1>Dashboard</h1>
+  <div class="cards">
+    <div class="card"><h3>Vendas Hoje</h3><p>R$ 0,00</p></div>
+    <div class="card"><h3>Pedidos</h3><p>0</p></div>
+    <div class="card"><h3>Clientes Novos</h3><p>0</p></div>
+    <div class="card"><h3>Tickets Abertos</h3><p>0</p></div>
+  </div>
+</section>
+
+<!-- CATEGORIAS -->
+<section id="categorias" style="margin-top:40px;">
+  <h1>Categorias</h1>
+  <table>
+    <tr><th>Categoria</th><th>Produtos</th><th>Ações</th></tr>
+    <tr><td>Exemplo</td><td>0</td><td>Editar</td></tr>
+  </table>
+</section>
+
+<!-- PRODUTOS -->
+<section id="produtos" style="margin-top:40px;">
+  <h1>Produtos</h1>
+  <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(180px,1fr)); gap:20px;">
+    <div class="card" style="text-align:center;">
+      <div style="width:80px; height:80px; background:#eee; margin:auto; border-radius:6px;"></div>
+      <p>Produto Exemplo</p>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTES -->
+<section id="clientes" style="margin-top:40px;">
+  <h1>Clientes</h1>
+  <table>
+    <tr><th>Nome</th><th>Email</th><th>Pedidos</th></tr>
+    <tr><td>—</td><td>—</td><td>0</td></tr>
+  </table>
+</section>
+
+<!-- VENDAS -->
+<section id="vendas" style="margin-top:40px;">
+  <h1>Vendas</h1>
+  <table>
+    <tr><th>ID</th><th>Cliente</th><th>Valor</th><th>Status</th></tr>
+    <tr><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+  </table>
+</section>
+
+  </div>
+</body>
+  </html>
